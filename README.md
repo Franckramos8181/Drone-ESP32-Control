@@ -46,9 +46,6 @@ since it does not support video encoding.
 DroneBridge for ESP32 supports ESP-NOW LR, enabling ranges of more than 1km with external receiving antennas.<br />The number of drones is only limited by the channel capacity and the ESP32s processing power. All data is encrypted using AES256-GCM.
 </div>
 
-## Drone Light Show Edition (DLSE)
-![DragonDroneShow](https://github.com/user-attachments/assets/979ba184-3fab-4bdf-a315-61321d533b82)
-
 Special version that is optimised to work for Drone Shows using [Skybrush](https://skybrush.io/)    
 Check [drone-bridge.com](https://drone-bridge.com) to get the latest release!
 
